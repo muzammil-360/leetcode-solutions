@@ -384,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4020-elevator-requests-i](https://github.com/muzammil-360/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/muzammil-360/leetcode-solutions/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/muzammil-360/leetcode-solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/muzammil-360/leetcode-solutions/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -571,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3941-password-strength](https://github.com/muzammil-360/leetcode-solutions/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/muzammil-360/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/muzammil-360/leetcode-solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/muzammil-360/leetcode-solutions/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
 ## Sorting
 |  |
 | ------- |
