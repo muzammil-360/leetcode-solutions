@@ -13,13 +13,8 @@ class Solution {
             // }
             // ans+=x;
 
-            if(x>=3){
-                if(x%2==0){ans+=2;}
-                else{ans+=1;}
-            }
-            else{
-                ans+=x;
-            }
+            if(x%2==0){ans+=2;}
+            else{ans+=1;}
         }
         return ans;
     }
