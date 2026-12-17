@@ -1874,6 +1874,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/muzammil-360/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -1882,6 +1883,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/muzammil-360/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Minimax
 |  |
 | ------- |
@@ -1957,6 +1959,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0365-water-and-jug-problem](https://github.com/muzammil-360/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0565-array-nesting](https://github.com/muzammil-360/leetcode-solutions/tree/master/0565-array-nesting) |
 ## Sweep Line
@@ -2047,6 +2050,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0365-water-and-jug-problem](https://github.com/muzammil-360/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 ## Bézout's Lemma
 |  |
