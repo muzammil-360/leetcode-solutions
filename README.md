@@ -673,6 +673,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/muzammil-360/leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/muzammil-360/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2578-split-with-minimum-sum](https://github.com/muzammil-360/leetcode-solutions/tree/master/2578-split-with-minimum-sum) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [2706-buy-two-chocolates](https://github.com/muzammil-360/leetcode-solutions/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/muzammil-360/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
 | [2785-sort-vowels-in-a-string](https://github.com/muzammil-360/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
@@ -1886,6 +1887,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/muzammil-360/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/muzammil-360/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/muzammil-360/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -1900,6 +1902,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/muzammil-360/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/muzammil-360/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/muzammil-360/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Minimax
 |  |
 | ------- |
@@ -2073,6 +2076,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/muzammil-360/leetcode-solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0365-water-and-jug-problem](https://github.com/muzammil-360/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
+| [2583-kth-largest-sum-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Bézout's Lemma
 |  |
 | ------- |
