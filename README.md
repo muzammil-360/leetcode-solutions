@@ -482,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/muzammil-360/leetcode-solutions/tree/master/0804-unique-morse-code-words) |
 | [0817-linked-list-components](https://github.com/muzammil-360/leetcode-solutions/tree/master/0817-linked-list-components) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/muzammil-360/leetcode-solutions/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0888-fair-candy-swap](https://github.com/muzammil-360/leetcode-solutions/tree/master/0888-fair-candy-swap) |
 | [0890-find-and-replace-pattern](https://github.com/muzammil-360/leetcode-solutions/tree/master/0890-find-and-replace-pattern) |
 | [0904-fruit-into-baskets](https://github.com/muzammil-360/leetcode-solutions/tree/master/0904-fruit-into-baskets) |
@@ -1938,6 +1939,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/muzammil-360/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
@@ -1970,6 +1972,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/muzammil-360/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
@@ -2067,6 +2070,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0565-array-nesting](https://github.com/muzammil-360/leetcode-solutions/tree/master/0565-array-nesting) |
 | [0662-maximum-width-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Sweep Line
@@ -2168,6 +2172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/muzammil-360/leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0365-water-and-jug-problem](https://github.com/muzammil-360/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0662-maximum-width-of-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/muzammil-360/leetcode-solutions/tree/master/2583-kth-largest-sum-in-a-binary-tree) |
 ## Bézout's Lemma
